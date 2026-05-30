@@ -1,0 +1,229 @@
+{
+	"info": {
+		"_postman_id": "f194ec60-2e33-401d-b0cf-fee3677b668b",
+		"name": "Leave&Attendance",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "20103137"
+	},
+	"item": [
+		{
+			"name": "AttendanceAdv",
+			"item": [
+				{
+					"name": "GetAttendanceReport",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \n  //\"employee_id\":[\"65f12c35b25ba4bfdc0e8552\",\"65f12c35b25ba4bfdc0e8553\"],\n    \"employee_id\":[\"65f12c35b25ba4bfdc0e8552\"],\n    \"start_date\":\"2024-03-17\",\n    \"end_date\":\"2024-03-30\",\n    \"employee_department_option_ids\":[\n        \"65ed33dffaf38364190fa7454444\"    \n    ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance-report/list/table-component/get-content",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance-report",
+								"list",
+								"table-component",
+								"get-content"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetEmployees",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance/sheet/attendance-sheet/get-employees?employee_department_option_ids=[\"66e906edb86f9cb75c05a29d\"]",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance",
+								"sheet",
+								"attendance-sheet",
+								"get-employees"
+							],
+							"query": [
+								{
+									"key": "employee_department_option_ids",
+									"value": "[\"66e906edb86f9cb75c05a29d\"]"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetLocations",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"data\": {\n    \"employee_job_division_option_ids\": \"66e906edb86f9cb75c05a29d\"\n  }\n}\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance/sheet/attendance-sheet/get-locations?employee_job_division_option_ids=[\"66e906edb86f9cb75c05a29d\"]",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance",
+								"sheet",
+								"attendance-sheet",
+								"get-locations"
+							],
+							"query": [
+								{
+									"key": "employee_job_division_option_ids",
+									"value": "[\"66e906edb86f9cb75c05a29d\"]"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetDepartment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"data\": {\n    \"employee_job_division_option_ids\": \"66e906edb86f9cb75c05a29d\"\n  }\n}\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance/sheet/attendance-sheet/get-department",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance",
+								"sheet",
+								"attendance-sheet",
+								"get-department"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetShiftInformation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance/test/table-component/test/66ebb090824e742117087d7c",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance",
+								"test",
+								"table-component",
+								"test",
+								"66ebb090824e742117087d7c"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAttendance",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \n  //\"employee_id\":[\"65f12c35b25ba4bfdc0e8552\",\"65f12c35b25ba4bfdc0e8553\"],\n    \"employee_id\":[\"65f12c35b25ba4bfdc0e8552\"],\n    \"start_date\":\"2024-03-17\",\n    \"end_date\":\"2024-03-30\",\n    \"employee_department_option_ids\":[\n        \"65ed33dffaf38364190fa7454444\"    \n    ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/component/modules/leave-and-attendance/attendance-report/list/table-component/get-content",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"component",
+								"modules",
+								"leave-and-attendance",
+								"attendance-report",
+								"list",
+								"table-component",
+								"get-content"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
